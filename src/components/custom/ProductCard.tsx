@@ -3,11 +3,10 @@ import {
   Edit, 
   Trash2, 
   Ruler, 
-  Package, 
+
   ChevronDown, 
   ChevronUp,
   Image as ImageIcon,
-  IndianRupee
 } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
