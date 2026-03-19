@@ -18,7 +18,7 @@ export function Navbar() {
             <div className="hidden sm:block">
               <h1 className="text-lg font-bold leading-tight">
                 <span className="bg-gradient-to-r from-amber-600 to-yellow-600 bg-clip-text text-transparent dark:from-amber-400 dark:to-yellow-400">
-                  Trophy Shop
+                  Memento World
                 </span>
               </h1>
               <p className="text-xs text-muted-foreground">Management System</p>

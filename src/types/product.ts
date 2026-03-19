@@ -12,7 +12,7 @@ export type ProductCategory =
   | 'Custom';
 
 // Product Size Variations
-export type ProductSize = 'S' | 'M' | 'L' | 'XL' | 'XXL';
+export type ProductSize = 'XS' | 'S' | 'M' | 'L' | 'XL' | 'XXL';
 
 // Product Dimensions
 export interface ProductDimensions {

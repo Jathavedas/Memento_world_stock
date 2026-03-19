@@ -36,7 +36,7 @@ export function ShopPage() {
               <Store className="h-8 w-8 text-white" />
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
-              Trophy Shop
+              Memento World
             </h1>
             <p className="text-lg text-white/90 max-w-2xl mx-auto">
               Browse our premium collection of trophies, medals, shields, and awards
